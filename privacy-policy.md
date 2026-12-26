@@ -1,15 +1,15 @@
 # Privacy Policy — DRAFT
 
-This draft is incomplete and is not ready for publication or submission.
+This draft is incomplete and is not ready for submission. Confirm the bracketed details before use.
 
 ## About the app
-Automation is intended to manage social media content in one place.
+The app is intended to automate the operator's own TikTok activity. [Describe which activities are automated.]
 
 ## Information and use
-[Confirm what account information, content, access tokens and other data the app accesses or stores, and why.]
+The operator says the app does not collect data. [Confirm whether the app accesses or uses TikTok account information, content, or access tokens, even temporarily, and why.]
 
 ## Sharing, storage and deletion
-[Confirm any service providers or recipients, where data is stored, how long it is kept and how it is deleted.]
+[Confirm whether any information is shared or stored, how long it is kept, and how it is deleted.]
 
-## User choices and contact
-[Confirm how users can revoke access, request access or deletion, and contact the operator.]
+## Contact and choices
+[Provide the operator's name and contact details, and explain how access can be revoked.]
